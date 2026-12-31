@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "2026 RECAP – My Comeback Story"
-subtitle: "Egy év a talpra állástól az új célokig"
+title: "Ez volt 2026!"
+subtitle: "A sztori a talpra állástól az új célokig"
 date: 2026-12-31
 categories: blog
 thumbnail: /img/20261231januárfebruár.jpg
