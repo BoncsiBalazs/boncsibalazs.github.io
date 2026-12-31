@@ -174,9 +174,9 @@ De látom benne a kezdeti bizonytalanságot, az emberi csalódásokat, a fizikai
 
 **Azt hiszem, ez volt 2026 legnagyobb személyes sikerélménye.**
 
-**Köszönöm szépen mindenkinek, aki valamilyen módon részese volt ennek az útnak!**
+**Köszönöm szépen mindenkinek, aki valamilyen módon részese volt ennek az útnak! <3**
 
 <p align="center">
-  <img src="/img/20261231novemberdecember.webp" alt="SET6" style="max-width:50%;">
+  <img src="/img/20261231novemberdecember.jpg" alt="SET6" style="max-width:50%;">
 </p>
 
